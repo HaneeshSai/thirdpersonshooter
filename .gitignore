@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot 4+
+.godot/
+
+# Godot 3.x (safe to include anyway)
+.import/
+export.cfg
+export_presets.cfg
+
+# Mono / C#
+.mono/
+*.csproj
+*.sln
+
+# OS junk
+.DS_Store
+Thumbs.db
